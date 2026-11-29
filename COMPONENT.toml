@@ -1,0 +1,30 @@
+# ---
+# schema: .sigmaos-component JSON schema
+# ---
+
+[component]
+name = "sigmaos-epic-games"
+kind = "cli_tool"
+version = "1.0.0"
+format = "source"
+id = "sigmaos-epic-games"
+license = "GPL-3.0-or-later"
+description = "Epic Games launcher (legendary/heroic)."
+
+[component.metadata]
+category = "sigmaos"
+branch = "main"
+docs = "github-wiki"
+
+[contract]
+provides = ["epic_games_launcher"]
+depends_on = []
+
+[maturity]
+status = "Stable"
+test_evidence = "bash -n clean; --help verified"
+next_milestone = "desktop integration"
+
+[capabilities]
+contract_version = "1.0.0"
+principles = ["DRY", "KISS", "SOLID"]

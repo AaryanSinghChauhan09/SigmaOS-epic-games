@@ -1,6 +1,6 @@
 ---
 name: sigmaos-epic-games-maintenance
-description: Maintain SigmaOS-epic-games (sigmaos): Epic Games launcher (legendary/heroic).
+description: "Maintain SigmaOS-epic-games (sigmaos): Epic Games launcher (legendary/heroic)."
 ---
 
 # SigmaOS-epic-games Maintenance & Parity Skill

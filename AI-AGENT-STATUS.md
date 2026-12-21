@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-epic-games
 - **Description:** Epic Games launcher (legendary/heroic).
-- **Implementation:** Rust crate — 1 source file(s), ~50 LOC + shell tool(s): `sigmaos-epic-games`
+- **Implementation:** Rust — 1 source file(s), ~50 LOC + 2 shell script(s), ~119 LOC + shell tool(s): `sigmaos-epic-games`
 - **Language:** rust · **Maturity:** Stable
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** docs(readme): regenerate with extracted CLI usage (2026-12-21)
+- **Last commit:** docs(skill): fill maintenance status fields from STATUS.md (2026-12-21)
 - **Working tree:** clean
 
 ## Connection status

@@ -7,6 +7,17 @@
 - **Tests:** `tests/` present
 - **Provides:** `epic_games_launcher`
 
+## CLI
+
+```
+sigmaos-epic-games — SigmaOS Epic Games Launcher launcher
+
+Usage: sigmaos-epic-games [app-args...]
+
+Candidates (first available wins): legendary:heroic
+Set SIGMAOS_EPIC_GAMES_APPS="app1:app2" to override.
+```
+
 ## Next milestone
 
 desktop integration

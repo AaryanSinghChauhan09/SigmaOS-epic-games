@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  epic_games_launcher
+- Provides:  `epic_games_launcher`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 

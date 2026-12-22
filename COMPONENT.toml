@@ -5,7 +5,7 @@
 [component]
 name = "sigmaos-epic-games"
 kind = "cli_tool"
-version = "1.0.0"
+version = "0.1.0"
 format = "source"
 id = "sigmaos-epic-games"
 license = "GPL-3.0-or-later"

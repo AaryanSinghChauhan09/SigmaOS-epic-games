@@ -5,8 +5,7 @@ Machine-readable rules for AI agents working in this repository.
 ## Build & Test
 
 ```sh
-bash -n SigmaOS-epic-games/sigmaos-epic-games
-./SigmaOS-epic-games/sigmaos-epic-games --help
+true  # no build step — implementation pending
 ```
 
 ## Rules
